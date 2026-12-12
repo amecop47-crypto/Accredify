@@ -1,0 +1,20 @@
+Course Code: CSL501
+Course Title: Database Management Systems Lab
+Semester: Sem V (B.E. Computer Engineering)
+
+Lab Course Outcomes:
+CO1: Construct ER/EER models and implement normalized relational schemas using SQL DDL commands with integrity constraints.
+CO2: Formulate complex SQL queries involving joins, subqueries, aggregate functions, views, triggers, and stored procedures.
+CO3: Build database-backed applications integrating SQL/PL-SQL and NoSQL engines using modern tools.
+
+List of Experiments (10 Weeks):
+1. Problem Definition & ER/EER Modeling: Identify an enterprise domain and design an ER/EER diagram with cardinality and participation constraints using CASE modeling tools (Draw.io / MySQL Workbench).
+2. DDL & Integrity Constraints: Convert the ER schema into relational tables in PostgreSQL/MySQL with Primary Keys, Foreign Keys, CHECK, UNIQUE, and NOT NULL constraints.
+3. Basic & Intermediate DML Queries: Insert realistic test datasets and perform SELECT, UPDATE, DELETE, pattern matching, and sorting queries.
+4. Aggregate Functions & Grouping: Implement GROUP BY, HAVING, COUNT, SUM, AVG, MIN, MAX queries for analytical reporting.
+5. Complex Joins & Subqueries: Write Equi-Joins, Left/Right/Full Outer Joins, Self-Joins, and correlated nested subqueries.
+6. Views & Indexing Performance: Create updatable/read-only views and evaluate query execution plans (EXPLAIN ANALYZE) with and without B-Tree indexes.
+7. Triggers & Stored Procedures: Implement PL/pgSQL / PL-SQL stored procedures, functions, and BEFORE/AFTER triggers for automated audit logging.
+8. Transaction Management & Concurrency: Demonstrate COMMIT, ROLLBACK, SAVEPOINT, and isolation levels (READ COMMITTED vs SERIALIZABLE) across concurrent sessions.
+9. Database Connectivity Application: Develop a Python/Node.js CLI or web CRUD application connected securely to PostgreSQL using parameterized queries.
+10. NoSQL Document Database Exploration: Model and query JSON documents in MongoDB (insert, find, aggregation pipeline) and compare schema flexibility against RDBMS.

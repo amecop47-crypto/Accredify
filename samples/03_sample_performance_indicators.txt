@@ -1,0 +1,15 @@
+NBA Performance Indicators (PIs) - Computer Science & Engineering:
+1.3.1 (PO1): Apply fundamental engineering concepts of discrete structures, data structures, and system organization to compute and model problem domains.
+1.4.1 (PO1): Apply computer science and software modeling abstractions to formulate database and algorithmic representations.
+2.1.1 (PO2): Articulate problem statements and identify system requirements, entities, and constraints from domain descriptions.
+2.2.3 (PO2): Identify functional dependencies, anomalies, and computational bottlenecks in existing software/data models.
+2.3.1 (PO2): Evaluate alternative analytical models and query execution strategies using formal criteria.
+3.1.4 (PO3): Design modular software/database schemas satisfying functional requirements, integrity constraints, and performance targets.
+3.2.2 (PO3): Synthesize normalized relational architectures and transaction workflows to meet safety and reliability specifications.
+4.2.1 (PO4): Design and conduct empirical experiments/benchmarks on indexing, query plans, or concurrency mechanisms and interpret results.
+5.1.1 (PO5): Select and utilize modern database engines (PostgreSQL, MySQL, MongoDB) and CASE modeling tools effectively.
+5.2.2 (PO5): Apply query profiling and schema visualization tools while recognizing scalability trade-offs.
+8.2.1 (PO8): Adhere to data privacy, security, and ethical engineering practices in managing user and enterprise records.
+9.1.2 (PO9): Collaborate effectively in team-based mini-projects and laboratory implementation tasks.
+10.1.2 (PO10): Produce structured technical documentation, ER specifications, and project reports cleanly.
+12.1.1 (PO12): Adapt to emerging distributed data architectures and lifelong learning in evolving database ecosystems.
